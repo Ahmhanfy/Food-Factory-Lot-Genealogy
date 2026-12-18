@@ -1,0 +1,4 @@
+shipment_code,pallet_id,loaded_at,distributor_name,packs_at_dispatch,includes_9001
+"DEMO-A","10001","2026-12-07T15:19:00.000Z","Delta Foods","9001 9002 9003 9004","true"
+"DEMO-B","10001","2026-12-07T17:49:00.000Z","Delta Foods","9002 9003 9004","false"
+"DEMO-C","10002","2026-12-07T17:49:00.000Z","Harbor Foods","9001 9005 9006 9007 9008","true"
